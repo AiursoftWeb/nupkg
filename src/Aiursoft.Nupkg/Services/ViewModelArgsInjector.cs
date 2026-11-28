@@ -95,6 +95,10 @@ public class ViewModelArgsInjector(
         _ = localizer["Nupkg — Your NuGet package registry"];
     
         _ = localizer["Edit API key"];
+        _ = localizer["API Key Usage"];
+        _ = localizer["Create API Key"];
+        _ = localizer["Edit API Key"];
+        _ = localizer["Revoke API Key"];
     }
 
     public void InjectSimple(

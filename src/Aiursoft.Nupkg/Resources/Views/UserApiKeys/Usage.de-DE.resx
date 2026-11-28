@@ -18,14 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API-Schlüssel erstellt!</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>API-Schlüssel</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Add this registry once so your local SDK can restore packages from it." xml:space="preserve">
+    <value>Fügen Sie dieses Registry einmal hinzu, damit Ihr lokales SDK Pakete daraus wiederherstellen kann.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Zurück zu API-Schlüsseln</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>Kopieren</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Bearbeiten</value>
+  </data>
   <data name="Expired" xml:space="preserve">
     <value>Abgelaufen</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Läuft ab</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Bald ablaufend</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Schlüsselpräfix</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Zuletzt verwendet</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Kein Ablaufdatum</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Bitte kopieren Sie Ihren neuen API-Schlüssel jetzt. Sie können ihn nicht erneut einsehen!</value>
   </data>
   <data name="Publish with NuGet" xml:space="preserve">
     <value>Mit NuGet veröffentlichen</value>
@@ -33,14 +69,44 @@
   <data name="Publishing permission is required. Ask an administrator to grant it to your account." xml:space="preserve">
     <value>Die Berechtigung zum Veröffentlichen ist erforderlich. Bitte bitten Sie einen Administrator, diese Berechtigung für Ihr Konto zu erteilen.</value>
   </data>
+  <data name="Register NuGet Source" xml:space="preserve">
+    <value>NuGet-Quelle registrieren</value>
+  </data>
   <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
     <value>Ersetzen Sie YOUR_API_KEY durch Ihren gespeicherten Schlüssel.</value>
   </data>
   <data name="Save this key now. It is shown only once." xml:space="preserve">
     <value>Speichern Sie diesen Schlüssel jetzt. Er wird nur einmal angezeigt.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Nur einmal angezeigt</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Speichern Sie den Schlüssel als maskiertes CI-Geheimnis, anstatt ihn in die Quellcodeverwaltung einzuchecken.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Speichern Sie dieses Geheimnis in Ihrem Passwort-Manager oder im CI-Geheimnis-Tresor.</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Verwendung</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Verwendung in CI / Umgebungsvariablen</value>
+  </data>
+  <data name="Use this key to authenticate NuGet CLI or CI pipelines with this package registry." xml:space="preserve">
+    <value>Verwenden Sie diesen Schlüssel, um NuGet CLI oder CI-Pipelines mit diesem Paket-Registry zu authentifizieren.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Ihr neuer API-Schlüssel</value>
+  </data>
   <data name="Your new key" xml:space="preserve">
     <value>Ihr neuer Schlüssel</value>
+  </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} Aufrufe</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} Veröffentlichungen</value>
   </data>
 
 </root>

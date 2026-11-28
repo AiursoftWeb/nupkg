@@ -18,14 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API-nøgle oprettet!</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>API-nøgler</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Add this registry once so your local SDK can restore packages from it." xml:space="preserve">
+    <value>Tilføj dette registreringskatalog én gang, så din lokale SDK kan gendanne pakker fra det.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Tilbage til API-nøgler</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>Kopiér</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Rediger</value>
+  </data>
   <data name="Expired" xml:space="preserve">
     <value>Udløbet</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Udløber</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Udløber snart</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Nøglepræfiks</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Sidst brugt</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Aldrig</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Ingen udløb</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Kopiér din nye API-nøgle nu. Du kan ikke se den igen!</value>
   </data>
   <data name="Publish with NuGet" xml:space="preserve">
     <value>Udgiv med NuGet</value>
@@ -33,14 +69,44 @@
   <data name="Publishing permission is required. Ask an administrator to grant it to your account." xml:space="preserve">
     <value>Det kræver tilladelse til at offentliggøre. Bed en administrator om at give tilladelse til din konto.</value>
   </data>
+  <data name="Register NuGet Source" xml:space="preserve">
+    <value>Registrer NuGet-kilde</value>
+  </data>
   <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
     <value>Erstat din gemte nøgle i stedet for YOUR_API_KEY.</value>
   </data>
   <data name="Save this key now. It is shown only once." xml:space="preserve">
     <value>Gem denne nøgle nu. Den vises kun én gang.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Vist én gang</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Gem nøglen som en maskeret CI-hemmelighed i stedet for at committe den til kildekontrol.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Gem denne hemmelighed i din adgangskodehåndtering eller dit CI-hemmelighedslager.</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Brug</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Brug i CI / miljøvariable</value>
+  </data>
+  <data name="Use this key to authenticate NuGet CLI or CI pipelines with this package registry." xml:space="preserve">
+    <value>Brug denne nøgle til at godkende NuGet CLI eller CI-pipelines med denne pakke-register.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Din nye API-nøgle</value>
+  </data>
   <data name="Your new key" xml:space="preserve">
     <value>Din nye nøgle</value>
+  </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} kald</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} publikationer</value>
   </data>
 
 </root>
