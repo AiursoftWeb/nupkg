@@ -18,14 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Created!" xml:space="preserve">
+    <value>สร้าง API Key แล้ว!</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>คีย์ API</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>ใช้งานอยู่</value>
+  </data>
+  <data name="Add this registry once so your local SDK can restore packages from it." xml:space="preserve">
+    <value>เพิ่ม registry นี้เพียงครั้งเดียวเพื่อให้ SDK ในเครื่องของคุณสามารถกู้คืน package จากแหล่งนี้ได้</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>กลับไปที่ API Keys</value>
   </data>
   <data name="Copy" xml:space="preserve">
     <value>คัดลอก</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>แก้ไข</value>
+  </data>
   <data name="Expired" xml:space="preserve">
     <value>หมดอายุ</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>กำลังจะหมดอายุ</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>คำนำหน้าคีย์</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>ครั้งล่าสุดที่ใช้</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>ไม่เคย</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>ไม่มีวันหมดอายุ</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>กรุณาคัดลอกคีย์ API ใหม่ของคุณตอนนี้ คุณจะไม่สามารถดูได้อีกครั้ง!</value>
   </data>
   <data name="Publish with NuGet" xml:space="preserve">
     <value>เผยแพร่ด้วย NuGet</value>
@@ -33,14 +69,44 @@
   <data name="Publishing permission is required. Ask an administrator to grant it to your account." xml:space="preserve">
     <value>ต้องมีสิทธิ์ในการเผยแพร่ กรุณาขอผู้ดูแลระบบให้สิทธิ์นี้แก่บัญชีของคุณ</value>
   </data>
+  <data name="Register NuGet Source" xml:space="preserve">
+    <value>เพิ่มแหล่ง NuGet</value>
+  </data>
   <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
     <value>แทนที่ YOUR_API_KEY ด้วยคีย์ที่คุณบันทึกไว้</value>
   </data>
   <data name="Save this key now. It is shown only once." xml:space="preserve">
     <value>บันทึกคีย์นี้ไว้ตอนนี้ เพราะจะแสดงเพียงครั้งเดียวเท่านั้น</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>แสดงเพียงครั้งเดียว</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>จัดเก็บคีย์เป็นความลับ CI แบบถูกซ่อน แทนที่จะคอมมิตเข้าระบบควบคุมเวอร์ชัน</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>เก็บคีย์ลับนี้ไว้ในตัวจัดการรหัสผ่านหรือคลังความลับ CI ของคุณ</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>การใช้งาน</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>ใช้กับ CI / ตัวแปรสภาพแวดล้อม</value>
+  </data>
+  <data name="Use this key to authenticate NuGet CLI or CI pipelines with this package registry." xml:space="preserve">
+    <value>ใช้คีย์นี้เพื่อตรวจสอบสิทธิ์ NuGet CLI หรือ CI pipelines กับ package registry นี้</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>คีย์ API ใหม่ของคุณ</value>
+  </data>
   <data name="Your new key" xml:space="preserve">
     <value>คีย์ใหม่ของคุณ</value>
+  </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} การเรียกใช้</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} รายการเผยแพร่</value>
   </data>
 
 </root>
