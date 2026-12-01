@@ -48,6 +48,9 @@
   <data name="Search packages" xml:space="preserve">
     <value>البحث في الحزم</value>
   </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>غير مُسند</value>
+  </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>غير المخصصة فقط</value>
   </data>

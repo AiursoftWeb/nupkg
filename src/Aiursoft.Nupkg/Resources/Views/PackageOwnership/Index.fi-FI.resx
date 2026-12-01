@@ -48,6 +48,9 @@
   <data name="Search packages" xml:space="preserve">
     <value>Etsi paketteja</value>
   </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Ei osoitetta</value>
+  </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Vain omistamattomat</value>
   </data>

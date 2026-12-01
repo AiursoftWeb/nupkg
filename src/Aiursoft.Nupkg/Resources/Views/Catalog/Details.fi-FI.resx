@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>Lisätty rekisteriin</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>Kaikki kehykset</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>Tekijät</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>Asennusmuoto</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Sisäinen julkaisu</value>
+  </data>
   <data name="Last updated" xml:space="preserve">
     <value>Viimeksi päivitetty</value>
   </data>
@@ -65,6 +71,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>Linkit</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>Luetteloitu</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Seuraava</value>
@@ -102,6 +111,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Rekisterin paketit, jotka ilmoittavat riippuvuuden tästä paketista. Tämä ei ole projekttilista eikä latausmäärät.</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Sivu {0} / {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>Esiskäyttö</value>
   </data>
@@ -128,6 +140,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>Asennuskomento valitsee tämän rekisterin eksplisiittisesti.</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Ei määritetty</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Ei listattu</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Ylävirtapeili</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Käyttäjät</value>

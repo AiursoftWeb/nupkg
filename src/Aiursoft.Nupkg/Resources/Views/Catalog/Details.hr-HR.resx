@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>Dodano u registar</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>Svi okviri</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>Autori</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>Format instalacije</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Interna izdanja</value>
+  </data>
   <data name="Latest registry update" xml:space="preserve">
     <value>Nedavna ažuriranja registra</value>
   </data>
@@ -62,6 +68,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>Poveznice</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>Popisano</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Dalje</value>
@@ -99,6 +108,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Paketi na ovom registru koji deklariraju ovisnost o ovom paketu. Ovo nije popis projekata ili broja preuzimanja.</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Stranica {0} od {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>Predizdanje</value>
   </data>
@@ -122,6 +134,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>Naredba za instalaciju eksplicitno odabire ovaj registar.</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Nedodijeljeno</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Nenavedeno</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Gornji ogledalo</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Koristi</value>

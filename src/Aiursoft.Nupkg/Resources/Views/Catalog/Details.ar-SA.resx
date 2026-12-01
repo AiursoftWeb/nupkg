@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>أُضيف إلى السجل</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>جميع الأطر</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>المؤلفون</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>صيغة التثبيت</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>إصدار داخلي</value>
+  </data>
   <data name="Last updated" xml:space="preserve">
     <value>آخر تحديث</value>
   </data>
@@ -65,6 +71,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>الروابط</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>مُدرَج</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>التالي</value>
@@ -102,6 +111,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>الحزم في هذا السجل التي تعلن عن اعتماد على هذا الحزمة. هذا ليس قائمة بالمشاريع أو عدد مرات التحميل.</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>صفحة {0} من {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>الإصدار التجريبي</value>
   </data>
@@ -128,6 +140,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>يحدد أمر التثبيت هذا السجل بشكل صريح.</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>غير مُعيّن</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>غير مدرج</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>مرآة مبدئية</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>مستخدم من قِبل</value>

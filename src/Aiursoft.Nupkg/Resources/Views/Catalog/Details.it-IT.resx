@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>Aggiunto al registro</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>Tutti i framework</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>Autori</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>Formato di installazione</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Rilascio interno</value>
+  </data>
   <data name="Last updated" xml:space="preserve">
     <value>Ultimo aggiornamento</value>
   </data>
@@ -65,6 +71,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>Collegamenti</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>Elencato</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Successivo</value>
@@ -102,6 +111,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Pacchetti in questo registro che dichiarano una dipendenza da questo pacchetto. Questo non è un elenco di progetti o conteggi dei download.</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Pagina {0} di {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>Pre-rilascio</value>
   </data>
@@ -128,6 +140,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>Il comando di installazione seleziona esplicitamente questo registro.</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Non assegnato</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Non elencato</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Specchio upstream</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Utilizzato da</value>

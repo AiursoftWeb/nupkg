@@ -54,6 +54,9 @@
   <data name="Packages" xml:space="preserve">
     <value>Пакеты</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Страница {0} из {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>Предварительная версия</value>
   </data>
@@ -77,6 +80,9 @@
   </data>
   <data name="Upload packages" xml:space="preserve">
     <value>Загрузить пакеты</value>
+  </data>
+  <data name="{0} packages" xml:space="preserve">
+    <value>Пакетов: {0}</value>
   </data>
 
 </root>

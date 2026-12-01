@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>Tilføjet til registreringskontoret</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>Alle frameworks</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>Forfattere</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>Installationsformat</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Intern udgivelse</value>
+  </data>
   <data name="Last updated" xml:space="preserve">
     <value>Senest opdateret</value>
   </data>
@@ -65,6 +71,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>Links</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>Listet</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Næste</value>
@@ -102,6 +111,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Pakker i dette register, der angiver en afhængighed af denne pakke. Dette er ikke en liste over projekter eller downloadtall.</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Side {0} af {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>Prerelease</value>
   </data>
@@ -128,6 +140,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>Installkommandoen vælger dette register eksplicit.</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Ikke tildelt</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Ikke vist</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Opstrøms spejling</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Bruges af</value>

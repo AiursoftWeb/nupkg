@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>Додано до реєстру</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>Усі фреймворки</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>Автори</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>Формат встановлення</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Внутрішній реліз</value>
+  </data>
   <data name="Last updated" xml:space="preserve">
     <value>Останнє оновлення</value>
   </data>
@@ -65,6 +71,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>Посилання</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>Перелічено</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Далі</value>
@@ -102,6 +111,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Пакети в цьому реєстрі, які заявляють залежність від цього пакету. Це не список проєктів або кількості завантажень.</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Сторінка {0} із {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>Пререлиз</value>
   </data>
@@ -128,6 +140,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>Команда встановлення явно вибирає цей реєстр.</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Не призначено</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Не вказано</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Дзеркало вищого рівня</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Використовується</value>

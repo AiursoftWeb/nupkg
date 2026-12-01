@@ -48,6 +48,9 @@
   <data name="Search packages" xml:space="preserve">
     <value>搜尋套件</value>
   </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>未指派</value>
+  </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>僅未指派</value>
   </data>

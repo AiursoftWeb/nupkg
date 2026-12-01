@@ -54,6 +54,9 @@
   <data name="Packages" xml:space="preserve">
     <value>패키지</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>{0} / {1} 페이지</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>사전 출시</value>
   </data>
@@ -77,6 +80,9 @@
   </data>
   <data name="Upload packages" xml:space="preserve">
     <value>패키지 업로드</value>
+  </data>
+  <data name="{0} packages" xml:space="preserve">
+    <value>{0}개의 패키지</value>
   </data>
 
 </root>
