@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>レジストリに追加された日</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>すべてのフレームワーク</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>作成者</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>インストール形式</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>内部リリース</value>
+  </data>
   <data name="Last updated" xml:space="preserve">
     <value>最終更新日</value>
   </data>
@@ -65,6 +71,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>リンク</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>掲載済み</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>次へ</value>
@@ -102,6 +111,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>このレジストリ上で、このパッケージへの依存関係が宣言されているパッケージの一覧です。これはプロジェクトの一覧やダウンロード数ではありません。</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>{0} / {1} ページ</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>プレリリース</value>
   </data>
@@ -128,6 +140,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>インストールコマンドは、このレジストリを明示的に選択します。</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>未割り当て</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>非公開</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>アップストリームミラー</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>使用元</value>

@@ -48,6 +48,9 @@
   <data name="Search packages" xml:space="preserve">
     <value>패키지 검색</value>
   </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>미지정</value>
+  </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>미지정된 항목만</value>
   </data>

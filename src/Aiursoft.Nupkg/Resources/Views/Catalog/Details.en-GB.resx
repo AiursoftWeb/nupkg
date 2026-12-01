@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>Added to registry</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>All frameworks</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>Authors</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>Installation format</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Internal release</value>
+  </data>
   <data name="Last updated" xml:space="preserve">
     <value>Last updated</value>
   </data>
@@ -65,6 +71,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>Links</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>Listed</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Next</value>
@@ -102,6 +111,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts.</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Page {0} of {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>Prerelease</value>
   </data>
@@ -128,6 +140,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>The install command selects this registry explicitly.</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Unassigned</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Unlisted</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Upstream mirror</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Used by</value>

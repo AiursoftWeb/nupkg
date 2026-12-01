@@ -48,6 +48,9 @@
   <data name="Search packages" xml:space="preserve">
     <value>Pretraži pakete</value>
   </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Nedodijeljeno</value>
+  </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Samo nepridruženi</value>
   </data>

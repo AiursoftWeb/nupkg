@@ -48,6 +48,9 @@
   <data name="Search packages" xml:space="preserve">
     <value>Zoek pakketten</value>
   </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Niet toegewezen</value>
+  </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Alleen niet toegewezen</value>
   </data>

@@ -48,6 +48,9 @@
   <data name="Search packages" xml:space="preserve">
     <value>Rechercher des paquets</value>
   </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Non attribué</value>
+  </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Non affectés uniquement</value>
   </data>

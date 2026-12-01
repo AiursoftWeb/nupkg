@@ -54,6 +54,9 @@
   <data name="Packages" xml:space="preserve">
     <value>الحزم</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>الصفحة {0} من {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>الإصدار التجريبي</value>
   </data>
@@ -77,6 +80,9 @@
   </data>
   <data name="Upload packages" xml:space="preserve">
     <value>رفع الحزم</value>
+  </data>
+  <data name="{0} packages" xml:space="preserve">
+    <value>{0} حزم</value>
   </data>
 
 </root>

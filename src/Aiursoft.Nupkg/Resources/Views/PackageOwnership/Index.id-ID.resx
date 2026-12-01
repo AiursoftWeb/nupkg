@@ -48,6 +48,9 @@
   <data name="Search packages" xml:space="preserve">
     <value>Cari paket</value>
   </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Tidak Ditugaskan</value>
+  </data>
   <data name="Unassigned only" xml:space="preserve">
     <value>Hanya yang belum ditugaskan</value>
   </data>

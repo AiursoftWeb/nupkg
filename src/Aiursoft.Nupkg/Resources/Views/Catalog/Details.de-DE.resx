@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>Im Registry hinzugefügt</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>Alle Frameworks</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>Autoren</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>Installationsformat</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Interne Veröffentlichung</value>
+  </data>
   <data name="Last updated" xml:space="preserve">
     <value>Zuletzt aktualisiert</value>
   </data>
@@ -65,6 +71,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>Links</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>Aufgeführt</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Weiter</value>
@@ -102,6 +111,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Pakete in diesem Registry, die eine Abhängigkeit von diesem Paket deklarieren. Dies ist keine Liste von Projekten oder Downloadzahlen.</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Seite {0} von {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>Vorausveröffentlichung</value>
   </data>
@@ -128,6 +140,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>Der Installationsbefehl wählt dieses Register ausdrücklich aus.</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Nicht zugewiesen</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Nicht gelistet</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Upstream-Spiegel</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Verwendet von</value>

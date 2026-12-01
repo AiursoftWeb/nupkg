@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>पंजीकरण में जोड़ा गया</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>सभी फ्रेमवर्क</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>लेखक</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>इंस्टॉलेशन प्रारूप</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>आंतरिक रिलीज़</value>
+  </data>
   <data name="Last updated" xml:space="preserve">
     <value>अंतिम अपडेट</value>
   </data>
@@ -65,6 +71,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>लिंक</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>सूचीबद्ध</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>अगला</value>
@@ -102,6 +111,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>इस रजिस्ट्री पर वे पैकेज जो इस पैकेज पर निर्भरता की घोषणा करते हैं। यह प्रोजेक्ट्स या डाउनलोड संख्याओं की सूची नहीं है।</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>पृष्ठ {0} / {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>पूर्व-रिलीज़</value>
   </data>
@@ -128,6 +140,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>इंस्टॉल कमांड इस रजिस्ट्री को स्पष्ट रूप से चुनती है।</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>अनुपिठित</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>अनलिस्टेड</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>अपस्ट्रीम मिरर</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>उपयोग करने वाले</value>

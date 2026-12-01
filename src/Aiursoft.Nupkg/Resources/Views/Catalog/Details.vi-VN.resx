@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>Đã thêm vào sổ đăng ký</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>Tất cả các framework</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>Tác giả</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>Định dạng cài đặt</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Bản phát hành nội bộ</value>
+  </data>
   <data name="Last updated" xml:space="preserve">
     <value>Cập nhật lần cuối</value>
   </data>
@@ -65,6 +71,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>Liên kết</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>Đã liệt kê</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Tiếp theo</value>
@@ -102,6 +111,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Các gói trên registry này có khai báo sự phụ thuộc vào gói này. Đây không phải là danh sách các dự án hoặc số lượt tải xuống.</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Trang {0} trên {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>Phiên bản trước</value>
   </data>
@@ -128,6 +140,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>Lệnh cài đặt chọn đăng ký này một cách rõ ràng.</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Chưa gán</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Không liệt kê</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Gương nguồn</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Được sử dụng bởi</value>

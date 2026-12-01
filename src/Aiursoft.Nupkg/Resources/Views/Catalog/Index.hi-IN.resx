@@ -54,6 +54,9 @@
   <data name="Packages" xml:space="preserve">
     <value>पैकेज</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>पृष्ठ {0} / {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>पूर्व-रिलीज़</value>
   </data>
@@ -77,6 +80,9 @@
   </data>
   <data name="Upload packages" xml:space="preserve">
     <value>पैकेज अपलोड करें</value>
+  </data>
+  <data name="{0} packages" xml:space="preserve">
+    <value>{0} पैकेज</value>
   </data>
 
 </root>

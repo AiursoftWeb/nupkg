@@ -21,6 +21,9 @@
       <data name="Added to registry" xml:space="preserve">
     <value>Adăugat în registru</value>
   </data>
+  <data name="All frameworks" xml:space="preserve">
+    <value>Toate framework-urile</value>
+  </data>
   <data name="Authors" xml:space="preserve">
     <value>Autori</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Installation format" xml:space="preserve">
     <value>Format de instalare</value>
   </data>
+  <data name="Internal release" xml:space="preserve">
+    <value>Lansare internă</value>
+  </data>
   <data name="Last updated" xml:space="preserve">
     <value>Ultima actualizare</value>
   </data>
@@ -65,6 +71,9 @@
   </data>
   <data name="Links" xml:space="preserve">
     <value>Legături</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>Listat</value>
   </data>
   <data name="Next" xml:space="preserve">
     <value>Următorul</value>
@@ -102,6 +111,9 @@
   <data name="Packages on this registry that declare a dependency on this package. This is not a list of projects or download counts." xml:space="preserve">
     <value>Pachete din acest registru care declară o dependență de acest pachet. Acesta nu este un listă de proiecte sau de număr de descărcări.</value>
   </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Pagina {0} din {1}</value>
+  </data>
   <data name="Prerelease" xml:space="preserve">
     <value>Prerelease</value>
   </data>
@@ -128,6 +140,15 @@
   </data>
   <data name="The install command selects this registry explicitly." xml:space="preserve">
     <value>Comanda de instalare selectează explicit acest registru.</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Nespecificat</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Nelistat</value>
+  </data>
+  <data name="Upstream mirror" xml:space="preserve">
+    <value>Oglindă upstream</value>
   </data>
   <data name="Used by" xml:space="preserve">
     <value>Folosit de</value>
