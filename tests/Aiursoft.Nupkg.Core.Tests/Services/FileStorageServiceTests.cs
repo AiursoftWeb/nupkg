@@ -141,6 +141,92 @@ namespace Aiursoft.Nupkg.Core.Tests.Services
             }
 
             [Fact]
+            public async Task ConcurrentIdenticalWritesSucceedWithoutSharingViolationOrTempFiles()
+            {
+                var payload = Encoding.ASCII.GetBytes(new string('X', 512 * 1024));
+                var gate = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+
+                var tasks = Enumerable.Range(0, 16)
+                    .Select(_ => Task.Run(async () =>
+                    {
+                        await gate.Task;
+                        await using var content = new MemoryStream(payload, writable: false);
+                        return await _target.PutAsync(
+                            "concurrent/pkg.nupkg",
+                            content,
+                            "binary/octet-stream",
+                            TestContext.Current.CancellationToken);
+                    }, TestContext.Current.CancellationToken))
+                    .ToArray();
+
+                gate.SetResult();
+                var results = await Task.WhenAll(tasks);
+
+                Assert.Equal(1, results.Count(r => r == StoragePutResult.Success));
+                Assert.Equal(15, results.Count(r => r == StoragePutResult.AlreadyExists));
+
+                var storedPath = Path.Combine(StorePath, "concurrent", "pkg.nupkg");
+                Assert.Equal(payload, await File.ReadAllBytesAsync(storedPath, TestContext.Current.CancellationToken));
+                Assert.Empty(Directory.GetFiles(Path.Combine(StorePath, "concurrent"), "*.tmp"));
+            }
+
+            [Fact]
+            public async Task ConcurrentConflictingWritesPreserveWinnerAndReportConflict()
+            {
+                var payloadA = Encoding.ASCII.GetBytes(new string('A', 256 * 1024));
+                var payloadB = Encoding.ASCII.GetBytes(new string('B', 256 * 1024));
+                var gate = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+
+                var taskA = Task.Run(async () =>
+                {
+                    await gate.Task;
+                    await using var content = new MemoryStream(payloadA, writable: false);
+                    return await _target.PutAsync(
+                        "conflict/pkg.nupkg",
+                        content,
+                        "binary/octet-stream",
+                        TestContext.Current.CancellationToken);
+                }, TestContext.Current.CancellationToken);
+
+                var taskB = Task.Run(async () =>
+                {
+                    await gate.Task;
+                    await using var content = new MemoryStream(payloadB, writable: false);
+                    return await _target.PutAsync(
+                        "conflict/pkg.nupkg",
+                        content,
+                        "binary/octet-stream",
+                        TestContext.Current.CancellationToken);
+                }, TestContext.Current.CancellationToken);
+
+                gate.SetResult();
+                var results = await Task.WhenAll(taskA, taskB);
+
+                Assert.Equal(1, results.Count(r => r == StoragePutResult.Success));
+                Assert.Equal(1, results.Count(r => r == StoragePutResult.Conflict));
+
+                var storedBytes = await File.ReadAllBytesAsync(
+                    Path.Combine(StorePath, "conflict", "pkg.nupkg"),
+                    TestContext.Current.CancellationToken);
+                Assert.True(storedBytes.SequenceEqual(payloadA) || storedBytes.SequenceEqual(payloadB));
+                Assert.Empty(Directory.GetFiles(Path.Combine(StorePath, "conflict"), "*.tmp"));
+            }
+
+            [Fact]
+            public async Task CancelledWriteDoesNotLeavePartialDestinationOrTempFile()
+            {
+                using var cts = new CancellationTokenSource();
+                await using var stream = new CancellingStream(cts);
+
+                await Assert.ThrowsAsync<OperationCanceledException>(() =>
+                    _target.PutAsync("cancelled/pkg.nupkg", stream, "binary/octet-stream", cts.Token));
+
+                var directory = Path.Combine(StorePath, "cancelled");
+                Assert.False(File.Exists(Path.Combine(directory, "pkg.nupkg")));
+                Assert.Empty(Directory.GetFiles(directory, "*.tmp"));
+            }
+
+            [Fact]
             public async Task NoAccessOutsideStorePath()
             {
                 foreach (var path in OutsideStorePathData)
@@ -247,5 +333,40 @@ namespace Aiursoft.Nupkg.Core.Tests.Services
     {
         public FileSystemStorageOptions Value => value;
         public FileSystemStorageOptions Get(string name) => value;
+    }
+
+    internal sealed class CancellingStream(CancellationTokenSource cts) : Stream
+    {
+        private bool _firstRead = true;
+
+        public override bool CanRead => true;
+        public override bool CanSeek => false;
+        public override bool CanWrite => false;
+        public override long Length => throw new NotSupportedException();
+        public override long Position
+        {
+            get => throw new NotSupportedException();
+            set => throw new NotSupportedException();
+        }
+
+        public override void Flush() => throw new NotSupportedException();
+        public override int Read(byte[] buffer, int offset, int count) => throw new NotSupportedException();
+        public override long Seek(long offset, SeekOrigin origin) => throw new NotSupportedException();
+        public override void SetLength(long value) => throw new NotSupportedException();
+        public override void Write(byte[] buffer, int offset, int count) => throw new NotSupportedException();
+
+        public override ValueTask<int> ReadAsync(Memory<byte> buffer, CancellationToken cancellationToken = default)
+        {
+            if (_firstRead)
+            {
+                _firstRead = false;
+                "partial-data"u8.CopyTo(buffer.Span);
+                return ValueTask.FromResult(12);
+            }
+
+            cts.Cancel();
+            cancellationToken.ThrowIfCancellationRequested();
+            return ValueTask.FromResult(0);
+        }
     }
 }

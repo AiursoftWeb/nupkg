@@ -16,9 +16,10 @@ namespace Aiursoft.Nupkg.Core
                 var registration = await GetOrCreateFamilyAsync(package, PackagePublisher.System, cancellationToken);
                 package.PackageFamilyId = registration.Id;
             }
+            PackageFamily family = null;
             try
             {
-                var family = await _context.PackageFamilies.SingleAsync(
+                family = await _context.PackageFamilies.SingleAsync(
                     f => f.Id == package.PackageFamilyId, cancellationToken);
                 if (!package.IsLocallyPublished && package.MirrorSource != null && family.IsLocallyPublished)
                     return PackageAddResult.PackageAlreadyExists;
@@ -35,7 +36,31 @@ namespace Aiursoft.Nupkg.Core
             }
             catch (DbUpdateException)
             {
-                return PackageAddResult.PackageAlreadyExists;
+                _context.Entry(package).State = EntityState.Detached;
+                if (family != null)
+                {
+                    _context.Entry(family).State = EntityState.Detached;
+                }
+
+                // Only report a duplicate if the package row actually exists (concurrent
+                // writer won the race) or if a concurrent local publication claimed the
+                // package family while a mirror write was in flight. Surface all other
+                // failures (SQLite locks, constraint violations, etc.) instead of masking them.
+                if (package.Id != null && package.Version != null)
+                {
+                    if (await ExistsAsync(package.Id, package.Version, cancellationToken))
+                    {
+                        return PackageAddResult.PackageAlreadyExists;
+                    }
+
+                    if (!package.IsLocallyPublished && package.MirrorSource != null &&
+                        await IsLocallyManagedAsync(package.Id, cancellationToken))
+                    {
+                        return PackageAddResult.PackageAlreadyExists;
+                    }
+                }
+
+                throw;
             }
         }
 
@@ -188,7 +213,7 @@ namespace Aiursoft.Nupkg.Core
             var package = await _context.Packages
                 .Where(p => p.Id == id)
                 .Where(p => p.NormalizedVersionString == version.ToNormalizedString())
-                .FirstOrDefaultAsync();
+                .FirstOrDefaultAsync(cancellationToken);
 
             if (package != null)
             {

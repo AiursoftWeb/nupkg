@@ -12,6 +12,10 @@ namespace Aiursoft.Nupkg.Core.Storage
         // See: https://github.com/dotnet/corefx/blob/master/src/Common/src/CoreLib/System/IO/Stream.cs#L35
         private const int DefaultCopyBufferSize = 81920;
 
+        // Striped per-path locks serialize only the microsecond publish check-and-move so
+        // File.Move(..., overwrite: false) cannot race on POSIX where rename() overwrites.
+        private static readonly Lock[] PathLocks = Enumerable.Range(0, 64).Select(_ => new Lock()).ToArray();
+
         private readonly string _storePath;
 
         public FileStorageService(IOptionsSnapshot<FileSystemStorageOptions> options)
@@ -65,22 +69,60 @@ namespace Aiursoft.Nupkg.Core.Storage
             // Ensure that the path exists.
             Directory.CreateDirectory(pathDirectory);
 
+            // Write to a unique temporary file in the same directory first, then move into place
+            // without overwriting. This guarantees readers and concurrent writers never observe
+            // a partially written or exclusively locked file at the destination path.
+            var tempPath = Path.Combine(pathDirectory, $".{Path.GetFileName(path)}.{Guid.NewGuid():N}.tmp");
             try
             {
-                using (var fileStream = File.Open(path, FileMode.CreateNew))
+                await using (var fileStream = File.Open(tempPath, FileMode.CreateNew, FileAccess.Write, FileShare.None))
                 {
                     await content.CopyToAsync(fileStream, DefaultCopyBufferSize, cancellationToken);
-                    return StoragePutResult.Success;
+                    await fileStream.FlushAsync(cancellationToken);
                 }
-            }
-            catch (IOException) when (File.Exists(path))
-            {
-                using (var targetStream = File.Open(path, FileMode.Open, FileAccess.Read, FileShare.Read))
+
+                var moved = false;
+                try
                 {
-                    content.Position = 0;
-                    return content.Matches(targetStream)
-                        ? StoragePutResult.AlreadyExists
-                        : StoragePutResult.Conflict;
+                    lock (GetPathLock(path))
+                    {
+                        if (!File.Exists(path))
+                        {
+                            File.Move(tempPath, path, overwrite: false);
+                            moved = true;
+                        }
+                    }
+
+                    if (moved)
+                    {
+                        return StoragePutResult.Success;
+                    }
+                }
+                catch (IOException) when (File.Exists(path))
+                {
+                    // Another process created the target path concurrently.
+                }
+
+                await using var targetStream = File.Open(path, FileMode.Open, FileAccess.Read, FileShare.Read);
+                content.Position = 0;
+                return content.Matches(targetStream)
+                    ? StoragePutResult.AlreadyExists
+                    : StoragePutResult.Conflict;
+            }
+            finally
+            {
+                try
+                {
+                    if (File.Exists(tempPath))
+                    {
+                        File.Delete(tempPath);
+                    }
+                }
+                catch (IOException)
+                {
+                }
+                catch (UnauthorizedAccessException)
+                {
                 }
             }
         }
@@ -118,5 +160,8 @@ namespace Aiursoft.Nupkg.Core.Storage
 
             return fullPath;
         }
+
+        private static Lock GetPathLock(string fullPath) =>
+            PathLocks[(uint)StringComparer.OrdinalIgnoreCase.GetHashCode(fullPath) % PathLocks.Length];
     }
 }

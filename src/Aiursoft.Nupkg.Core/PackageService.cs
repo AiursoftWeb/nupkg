@@ -144,7 +144,13 @@ namespace Aiursoft.Nupkg.Core
                         version,
                         result);
 
-                    return result == PackageIndexingResult.Success;
+                    // PackageAlreadyExists can happen when a concurrent request mirrored this
+                    // exact package between our initial check and indexing. Confirm the row is
+                    // actually present so concurrent mirror races succeed without masking a
+                    // mirror rejected by concurrent local publication of the same package family.
+                    return result == PackageIndexingResult.Success ||
+                        (result == PackageIndexingResult.PackageAlreadyExists &&
+                         await _db.ExistsAsync(id, version, cancellationToken));
                 }
             }
             catch (Exception e)
