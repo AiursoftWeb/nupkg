@@ -10,7 +10,7 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Markdig" Version="1.7.1" />
+    <PackageReference Include="Markdig" Version="1.8.0" />
     <PackageReference Include="Aiursoft.ClickhouseLoggerProvider" Version="10.0.32" />
     <PackageReference Include="Aiursoft.Dotlang.Analyzers" Version="10.0.79">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
