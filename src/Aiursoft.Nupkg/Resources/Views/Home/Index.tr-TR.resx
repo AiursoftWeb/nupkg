@@ -1,24 +1,25 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Uzun süreli görevler (örneğin e-postalar veya AI) için "Fire-and-forget" desteği, kuyruk yönetimi, paralel işlem ve iptal için bir GUI ile birlikte.</value>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Uzun süreli görevler (örneğin e-postalar veya AI) için &quot;Fire-and-forget&quot; desteği, kuyruk yönetimi, paralel işlem ve iptal için bir GUI ile birlikte.</value>
   </data>
   <data name="01 / Connect your client" xml:space="preserve">
     <value>01 / İstemcinizi bağlayın</value>
@@ -80,7 +81,7 @@
   <data name="Aiursoft Nupkg" xml:space="preserve">
     <value>Aiursoft Nupkg</value>
   </data>
-  <data name="Aiursoft Nupkg is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Nupkg is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Aiursoft Nupkg, kurumsal projeler için nihai tercihimizdir! Geliştiriciler için tasarlandı, hafif ama güçlüdür. Kimlik doğrulama ve kullanıcı yönetimi için gerekli tüm standart kodlardan kurtulabiliriz.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -219,13 +220,13 @@
     <value>Kapsamlı Dokümantasyon</value>
   </data>
   <data name="Comprehensive usage tutorials in both English and Chinese." xml:space="preserve">
-    <value>Kapsamlı kullanım kılavuzları hem İngilizce hem de Çince'de.</value>
+    <value>Kapsamlı kullanım kılavuzları hem İngilizce hem de Çince&apos;de.</value>
   </data>
   <data name="Concise Docs" xml:space="preserve">
     <value>Kısa Belgeler</value>
   </data>
   <data name="Connect S360 to control mirrored dependencies with package policies and independent artifact verification." xml:space="preserve">
-    <value>Aynalanan bağımlılıkları paket politikaları ve bağımsız artefakt doğrulaması ile kontrol etmek için S360'ı bağlayın.</value>
+    <value>Aynalanan bağımlılıkları paket politikaları ve bağımsız artefakt doğrulaması ile kontrol etmek için S360&apos;ı bağlayın.</value>
   </data>
   <data name="Connect in a moment" xml:space="preserve">
     <value>Anında Bağlan</value>
@@ -297,7 +298,7 @@
     <value>Herkes için tasarlandı, başlangıç seviyesinden uzmanlara kadar.</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>Konteyner çağı için tasarlandı. GitLab için önceden yapılandırılmış CI/CD pipeline'ları içerir. Kodu gönderin, sıkı şekilde kod denetimi geçin, otomatik test yapın ve Docker Swarm veya Kubernetes'e otomatik olarak dağıtın.</value>
+    <value>Konteyner çağı için tasarlandı. GitLab için önceden yapılandırılmış CI/CD pipeline&apos;ları içerir. Kodu gönderin, sıkı şekilde kod denetimi geçin, otomatik test yapın ve Docker Swarm veya Kubernetes&apos;e otomatik olarak dağıtın.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Geliştirme &amp; Üretim</value>
@@ -305,7 +306,7 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps Uyumlu</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Yalnızca UTC ile geliştirin; sistem tarihleri otomatik olarak kullanıcının yerel saat dilimine dönüştürür ve görüntüler.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -360,7 +361,7 @@
     <value>Entity Framework Core dahil</value>
   </data>
   <data name="Explore Nopkg" xml:space="preserve">
-    <value>Nopkg'yi Keşfet</value>
+    <value>Nopkg&apos;yi Keşfet</value>
   </data>
   <data name="Explore packages" xml:space="preserve">
     <value>Paketleri Keşfet</value>
@@ -491,7 +492,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>İşte aradığınız cevaplardan bazıları.</value>
   </data>
-  <data name="Here's what developers from our community have to say." xml:space="preserve">
+  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
     <value>Topluluğumuzdaki geliştiricilerin söyledikleri.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -509,8 +510,8 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Uygulamamı nasıl dağıtırım?</value>
   </data>
-  <data name="I built Aiursoft Nupkg because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a nupkg; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Aiursoft Nupkg'ı her yeni girişim projesi için aynı Auth, Log ve CI/CD borularını ayarlamaktan bıktığımdan oluşturdum. Bu sadece bir şablon değil; yüksek yoğunluklu üretim ortamlarında yıllar boyu birikmiş en iyi uygulamaların kristalleşmiş hâli. Takımımın sıkıcı kurulum aşamasını atlayıp doğrudan iş mantığına geçmesini sağlıyor.</value>
+  <data name="I built Aiursoft Nupkg because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a nupkg; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+    <value>Aiursoft Nupkg&apos;ı her yeni girişim projesi için aynı Auth, Log ve CI/CD borularını ayarlamaktan bıktığımdan oluşturdum. Bu sadece bir şablon değil; yüksek yoğunluklu üretim ortamlarında yıllar boyu birikmiş en iyi uygulamaların kristalleşmiş hâli. Takımımın sıkıcı kurulum aşamasını atlayıp doğrudan iş mantığına geçmesini sağlıyor.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>IDE Desteği</value>
@@ -543,7 +544,7 @@
     <value>Uyumluluk</value>
   </data>
   <data name="Is it free to use Aiursoft Nupkg?" xml:space="preserve">
-    <value>Aiursoft Nupkg'ı kullanmak ücretsiz mi?</value>
+    <value>Aiursoft Nupkg&apos;ı kullanmak ücretsiz mi?</value>
   </data>
   <data name="Job Queue &amp; Scheduling GUI" xml:space="preserve">
     <value>İş Kuyruğu ve Zamanlama Arayüzü</value>
@@ -585,7 +586,7 @@
     <value>Yönetim Paneli</value>
   </data>
   <data name="Markdown To HTML" xml:space="preserve">
-    <value>Markdown'dan HTML'e</value>
+    <value>Markdown&apos;dan HTML&apos;e</value>
   </data>
   <data name="Meet Aiursoft Nopkg, our npm registry with the same approach to publishing and caching." xml:space="preserve">
     <value>Aiursoft Nopkg ile tanışın; yayınlama ve önbellekleme konusunda aynı yaklaşımı benimseyen npm kayıt defterimiz.</value>
@@ -669,7 +670,7 @@
     <value>OIDC &amp; SSO</value>
   </data>
   <data name="ORM &amp; Migrations" xml:space="preserve">
-    <value>ORM ve Migration'lar</value>
+    <value>ORM ve Migration&apos;lar</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Çevrimdışı Kullanım Destekli</value>
@@ -794,10 +795,10 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Akıllı Yapılandırma Geçersiz Kılma</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Kullanıcının sistem ayarlarına uyum sağlayabilen akıllı karanlık mod.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Kullanıcının sistem ayarlarına otomatik olarak uyum sağlayan akıllı karanlık mod.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -812,8 +813,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Yeni bir proje başlat</value>
   </data>
-  <data name="Start with a single 'docker run' command." xml:space="preserve">
-    <value>Tek bir 'docker run' komutuyla başlayın.</value>
+  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
+    <value>Tek bir &apos;docker run&apos; komutuyla başlayın.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Hiç yapılandırma gerektirmeden başlar</value>
@@ -863,7 +864,7 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>Felsefe</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
     <value>Saha koşullarında kanıtlanmış, kesin .NET kurumsal temeli. Kimlik doğrulamadan yapay zekâya kadar zor kısımları sizin yerinize biz çözdük.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
@@ -884,7 +885,7 @@
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>Zaman dilimi farkındalığına sahip alanlar</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>AnduinOS, StatHub ve Warp gibi üretim düzeyindeki uygulamalar tarafından güvenilir. Sadece bu kodu paylaşmakla kalmıyoruz; tamamen bu kodla işimizi yürütüyoruz.</value>
   </data>
   <data name="Two ecosystems. One familiar experience." xml:space="preserve">
@@ -903,7 +904,7 @@
     <value>Kullanım</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
-    <value>Onu SaaS'ınız için bir temel, mobil uygulamanız için bir arka uç, bir kurumsal web sitesi veya kişisel bir blog olarak kullanın. Olanaklar sonsuzdur.</value>
+    <value>Onu SaaS&apos;ınız için bir temel, mobil uygulamanız için bir arka uç, bir kurumsal web sitesi veya kişisel bir blog olarak kullanın. Olanaklar sonsuzdur.</value>
   </data>
   <data name="Use it. Ship it." xml:space="preserve">
     <value>Kullan. Dağıt.</value>
@@ -912,7 +913,7 @@
     <value>Bu örneğe bağlanmak için aşağıdaki komutları kullanın. Yayınlama işlemi, kişisel bir anahtar ve yayınlama izni gerektirir.</value>
   </data>
   <data name="View on GitHub" xml:space="preserve">
-    <value>GitHub'da Görüntüle</value>
+    <value>GitHub&apos;da Görüntüle</value>
   </data>
   <data name="WebApplicationFactory available" xml:space="preserve">
     <value>WebApplicationFactory mevcut</value>
@@ -941,13 +942,13 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>GitHub Tartışmaları aracılığıyla topluluk desteği alabilirsiniz. Lütfen bizim</value>
   </data>
-  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
-    <value>.NET 10 SDK'ye, npm'ye ve Visual Studio veya JetBrains Rider gibi favori IDE'nize ihtiyacınız olacak. Tüm kurulum kılavuzunu belgelerimizde bulabilirsiniz.</value>
+  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+    <value>.NET 10 SDK&apos;ye, npm&apos;ye ve Visual Studio veya JetBrains Rider gibi favori IDE&apos;nize ihtiyacınız olacak. Tüm kurulum kılavuzunu belgelerimizde bulabilirsiniz.</value>
   </data>
   <data name="Your NuGet registry. Your infrastructure." xml:space="preserve">
     <value>NuGet kayıt defteriniz. Altyapınız.</value>
   </data>
-  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Şirketinizin kullanıcıları tekrar tekrar kayıt olmak zorunda kalmaz.</value>
   </data>
   <data name="Your registry, at a glance." xml:space="preserve">
@@ -983,4 +984,5 @@
   <data name="java.time API available" xml:space="preserve">
     <value>java.time API mevcut</value>
   </data>
+
 </root>
