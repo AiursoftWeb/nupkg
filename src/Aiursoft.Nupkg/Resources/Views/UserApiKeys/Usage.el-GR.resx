@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="API Key Created!" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="API Key Created!" xml:space="preserve">
     <value>Το κλειδί API δημιουργήθηκε!</value>
   </data>
   <data name="API Keys" xml:space="preserve">
@@ -60,7 +59,7 @@
   <data name="No expiration" xml:space="preserve">
     <value>Χωρίς λήξη</value>
   </data>
-  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+  <data name="Please copy your new API key now. You won't be able to see it again!" xml:space="preserve">
     <value>Παρακαλώ αντιγράψτε το νέο σας κλειδί API τώρα. Δεν θα μπορείτε να το δείτε ξανά!</value>
   </data>
   <data name="Publish with NuGet" xml:space="preserve">
@@ -79,7 +78,7 @@
     <value>Αποθηκεύστε αυτό το κλειδί τώρα. Εμφανίζεται μόνο μία φορά.</value>
   </data>
   <data name="Shown Once" xml:space="preserve">
-    <value>Εμφανίστηκε μία φορά</value>
+    <value>Εμφανίζεται μία φορά</value>
   </data>
   <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
     <value>Αποθηκεύστε το κλειδί ως κεκαλυμμένο μυστικό CI αντί να το υποβάλετε στον έλεγχο πηγής.</value>
@@ -94,10 +93,10 @@
     <value>Χρήση σε CI / Μεταβλητές Περιβάλλοντος</value>
   </data>
   <data name="Use this key to authenticate NuGet CLI or CI pipelines with this package registry." xml:space="preserve">
-    <value>Χρησιμοποιήστε αυτόν τον κλειδί για να επαληθεύσετε την ταυτότητα του NuGet CLI ή των γραμμών CI με αυτό το μητρώο πακέτων.</value>
+    <value>Χρησιμοποιήστε αυτό το κλειδί για τον έλεγχο ταυτότητας του NuGet CLI ή των αγωγών CI με αυτό το μητρώο πακέτων.</value>
   </data>
   <data name="Your New API Key" xml:space="preserve">
-    <value>Ο νέος κλειδί API σας</value>
+    <value>Το νέο σας κλειδί API</value>
   </data>
   <data name="Your new key" xml:space="preserve">
     <value>Ο νέος σας κλειδί</value>
@@ -108,5 +107,4 @@
   <data name="{0} publications" xml:space="preserve">
     <value>{0} δημοσιεύσεις</value>
   </data>
-
 </root>

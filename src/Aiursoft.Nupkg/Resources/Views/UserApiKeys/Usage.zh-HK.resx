@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="API Key Created!" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="API Key Created!" xml:space="preserve">
     <value>API 金鑰已建立！</value>
   </data>
   <data name="API Keys" xml:space="preserve">
@@ -28,7 +27,7 @@
     <value>使用中</value>
   </data>
   <data name="Add this registry once so your local SDK can restore packages from it." xml:space="preserve">
-    <value>只需新增一次此登錄檔，本地 SDK 即可從中還原套件。</value>
+    <value>只需新增一次此註冊表，本地 SDK 即可從中還原套件。</value>
   </data>
   <data name="Back to API Keys" xml:space="preserve">
     <value>返回 API 金鑰</value>
@@ -60,7 +59,7 @@
   <data name="No expiration" xml:space="preserve">
     <value>無期限</value>
   </data>
-  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+  <data name="Please copy your new API key now. You won't be able to see it again!" xml:space="preserve">
     <value>請立即複製您的新 API 金鑰。您將無法再次查看！</value>
   </data>
   <data name="Publish with NuGet" xml:space="preserve">
@@ -94,10 +93,10 @@
     <value>於 CI / 環境變數中使用</value>
   </data>
   <data name="Use this key to authenticate NuGet CLI or CI pipelines with this package registry." xml:space="preserve">
-    <value>使用此金鑰以驗證 NuGet CLI 或 CI 管線與此套件註冊表。</value>
+    <value>使用此金鑰向此套件註冊表驗證 NuGet CLI 或 CI 管線的身份。</value>
   </data>
   <data name="Your New API Key" xml:space="preserve">
-    <value>你嘅新 API 金鑰</value>
+    <value>您的新 API 金鑰</value>
   </data>
   <data name="Your new key" xml:space="preserve">
     <value>您的新金鑰</value>
@@ -108,5 +107,4 @@
   <data name="{0} publications" xml:space="preserve">
     <value>{0} 個發布</value>
   </data>
-
 </root>
