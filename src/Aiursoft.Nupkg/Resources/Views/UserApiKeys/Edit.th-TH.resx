@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="+1 Year" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="+1 Year" xml:space="preserve">
     <value>+1 ปี</value>
   </data>
   <data name="+10 Years" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>+30 วัน</value>
   </data>
   <data name="A name to help you identify where this key is used." xml:space="preserve">
-    <value>ชื่อเพื่อช่วยให้คุณระบุได้ว่าคีย์นี้ถูกใช้在哪里</value>
+    <value>ชื่อเพื่อช่วยให้คุณระบุได้ว่าคีย์นี้ถูกใช้งานที่ใด</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
@@ -39,7 +38,7 @@
   <data name="Created" xml:space="preserve">
     <value>สร้างเมื่อ</value>
   </data>
-  <data name="Edit API key" xml:space="preserve">
+  <data name="Edit API Key" xml:space="preserve">
     <value>แก้ไขคีย์ API</value>
   </data>
   <data name="Enter a UTC time, or leave blank for no expiration." xml:space="preserve">
@@ -57,7 +56,7 @@
   <data name="Key Prefix" xml:space="preserve">
     <value>คำนำหน้าคีย์</value>
   </data>
-  <data name="Key details" xml:space="preserve">
+  <data name="Key Details" xml:space="preserve">
     <value>รายละเอียดคีย์</value>
   </data>
   <data name="Last Used" xml:space="preserve">
@@ -66,20 +65,19 @@
   <data name="Never" xml:space="preserve">
     <value>ไม่เคย</value>
   </data>
-  <data name="Save changes" xml:space="preserve">
+  <data name="Save Changes" xml:space="preserve">
     <value>บันทึกการเปลี่ยนแปลง</value>
   </data>
   <data name="Saving keeps the same key. Applications do not need to update their credentials." xml:space="preserve">
-    <value>การบันทึกจะรักษา key เดิมไว้ แอปพลิเคชันไม่จำเป็นต้องอัปเดตข้อมูลรับรองของพวกเขา</value>
+    <value>การบันทึกจะยังคงใช้คีย์เดิม แอปพลิเคชันไม่จำเป็นต้องอัปเดตข้อมูลรับรองใหม่</value>
   </data>
   <data name="Total Calls" xml:space="preserve">
     <value>จำนวนการเรียกทั้งหมด</value>
   </data>
-  <data name="Update the key&apos;s friendly name or expiration time without rotating the secret." xml:space="preserve">
-    <value>อัปเดตชื่อที่เป็นมิตรของคีย์หรือเวลาหมดอายุโดยไม่หมุนเวียนคีย์ลับ</value>
+  <data name="Update the key's friendly name or expiration time without rotating the secret." xml:space="preserve">
+    <value>อัปเดตชื่อเรียกของคีย์หรือเวลาหมดอายุโดยไม่ต้องเปลี่ยนคีย์ลับ</value>
   </data>
   <data name="e.g. GitLab CI, My Laptop" xml:space="preserve">
     <value>เช่น GitLab CI, โน้ตบุ๊กของฉัน</value>
   </data>
-
 </root>
